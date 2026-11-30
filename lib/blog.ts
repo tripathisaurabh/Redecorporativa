@@ -4907,6 +4907,730 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     relatedApp: { label: "Zoho Inventory Implementation", href: "/zoho-inventory" }
+  },
+  {
+    "slug": "zoho-inventory-transfer-orders-stock-transfer-guide",
+    "title": "Zoho Inventory Transfer Orders: Moving Stock Between Warehouses Without Losing Track",
+    "metaTitle": "Zoho Inventory Transfer Orders (2026) | Stock Transfer, In-Transit & GST Guide",
+    "description": "How transfer orders work in Zoho Inventory: initiating versus instant transfers, in-transit stock, batch and serial items, approvals, and the GST and e-way bill questions Indian businesses with multiple branches need to settle first.",
+    "keywords": [
+      "Zoho Inventory transfer order",
+      "Zoho Inventory stock transfer",
+      "transfer stock between warehouses Zoho",
+      "Zoho Inventory in transit stock",
+      "branch stock transfer GST India"
+    ],
+    "category": "Zoho Inventory",
+    "date": "2026-11-16",
+    "readMins": 7,
+    "excerpt": "Transfer orders are how stock moves between your warehouses in Zoho Inventory. Used properly they keep both locations accurate while goods are on the road; used loosely they create phantom stock and GST headaches.",
+    "content": [
+      {
+        "type": "p",
+        "text": "Once a business runs more than one warehouse, stock starts moving between them: a factory sends finished goods to a depot, a central store replenishes branches, a retail outlet returns slow movers. If those movements are recorded as an adjustment in one place and another adjustment somewhere else, nobody can tell what is actually on the truck. Zoho Inventory's transfer orders exist to record the movement as one document with a source, a destination and a status."
+      },
+      {
+        "type": "h2",
+        "text": "Before you start"
+      },
+      {
+        "type": "p",
+        "text": "You need at least two warehouses or locations set up in Zoho Inventory before the transfer order module is useful. Each Zoho Inventory plan includes a set number of locations, with extra locations available as a paid add-on, so check your plan's allowance before adding depots. Plan limits and add-on prices change, so verify them on Zoho's official Inventory pricing page."
+      },
+      {
+        "type": "h2",
+        "text": "Two ways to record a transfer"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Option",
+          "What happens",
+          "Use it when"
+        ],
+        "rows": [
+          [
+            "Initiate Transfer",
+            "The order moves to In Transit. Stock leaves the source, and the destination records receipt later with Mark as Received and a receive date",
+            "Goods travel for hours or days, by your own vehicle or a transporter"
+          ],
+          [
+            "Transfer and Receive",
+            "Stock moves from source to destination immediately",
+            "Same-site moves, very short trips, or recording a transfer that already happened"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The In Transit status is the reason to use transfer orders at all. It shows exactly which goods have left one site and not yet arrived at the other, so a branch manager cannot sell stock that is still on the road, and a shortfall on arrival is visible against a specific document instead of disappearing into a month-end variance."
+      },
+      {
+        "type": "h2",
+        "text": "Rules worth knowing"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "One source and one destination per order. Zoho's knowledge base confirms you cannot split a single transfer order across multiple warehouses, so a central store supplying five branches raises five orders",
+          "Serial-tracked items need the specific serial numbers selected, matching the quantity being moved",
+          "Batch-tracked items need the source batch chosen and, where relevant, a destination batch reference, with batch quantities adding up to the order quantity",
+          "Shipment tracking through the AfterShip integration needs a tracking number and an order in In Transit",
+          "Approvals can be switched on under Settings, Preferences, Approvals, so transfers above routine levels are reviewed before stock moves"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "With approvals switched on"
+      },
+      {
+        "type": "p",
+        "text": "The flow becomes: the requester saves and submits the transfer order, an approver approves and initiates the transfer, and the receiving side marks it as transferred or received. Rejected orders can be corrected and resubmitted. This is useful when branches request stock from a central warehouse, because the warehouse team controls what actually leaves."
+      },
+      {
+        "type": "h2",
+        "text": "The GST question for Indian businesses"
+      },
+      {
+        "type": "p",
+        "text": "Transfer orders are an inventory document. Whether a particular movement also needs a tax invoice, a delivery challan or an e-way bill is a GST question, and the answer depends on how your locations are registered."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Scenario",
+          "Typical GST treatment",
+          "What to plan in Zoho"
+        ],
+        "rows": [
+          [
+            "Warehouses under the same GSTIN (usually the same state)",
+            "Generally not a supply; goods usually move on a delivery challan, with an e-way bill where the consignment value crosses the threshold (commonly ₹50,000)",
+            "Confirm how your setup generates the e-way bill for transfers; some teams raise a delivery challan for this"
+          ],
+          [
+            "Locations under different GSTINs (usually different states)",
+            "Treated as supply between distinct persons, so a tax invoice is normally required even though both sides belong to the same company",
+            "Decide whether to model the branch as a separate organisation or location and how the transfer invoice and input credit will be recorded in Zoho Books"
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "This is general guidance, not tax advice. GST rules, e-way bill thresholds and Zoho's transfer features change, so confirm the treatment for your locations with your chartered accountant and check current behaviour in your Zoho edition before go-live."
+      },
+      {
+        "type": "p",
+        "text": "Users on Zoho's community forum have asked for e-way bill generation directly from stock transfers within the same GSTIN, which tells you this is an area to test, not assume. Settling it at design stage avoids reworking documents after your first inter-branch dispatch."
+      },
+      {
+        "type": "h2",
+        "text": "Habits that keep multi-warehouse stock accurate"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Always use Initiate Transfer for anything that travels, so in-transit stock is visible",
+          "Receive on arrival, not at month-end. A transfer sitting in transit for weeks usually means goods were received without the system being updated",
+          "Count and note shortages on receipt, then raise an adjustment against the receiving warehouse with a clear reason",
+          "Review open in-transit transfers weekly as part of your stock control routine",
+          "Use reorder points per warehouse so branch replenishment requests are driven by real stock levels"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "As a certified Zoho partner, we design the warehouse and location structure, configure approvals and transfer workflows, and work with your accountant on the GST treatment for each branch, so stock movements and tax documents line up from day one."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can one transfer order move stock to several warehouses?",
+        "a": "No. A Zoho Inventory transfer order has one source and one destination warehouse. To supply several branches, create one transfer order per destination."
+      },
+      {
+        "q": "Does a transfer order reduce stock at the source immediately?",
+        "a": "When you choose Initiate Transfer, the order goes into In Transit and the destination records receipt later with Mark as Received. Transfer and Receive moves the stock to the destination right away. Use the in-transit flow for anything that physically travels."
+      },
+      {
+        "q": "Do I need a GST invoice for stock transfers between branches?",
+        "a": "It depends on registration. Transfers between locations under different GSTINs are generally treated as supplies and need a tax invoice; movements within the same GSTIN usually travel on a delivery challan, with an e-way bill above the value threshold. Confirm with your chartered accountant for your specific setup."
+      }
+    ],
+    "relatedApp": {
+      "label": "Zoho Inventory Implementation",
+      "href": "/zoho-inventory"
+    }
+  },
+  {
+    "slug": "zoho-inventory-vs-unleashed",
+    "title": "Zoho Inventory vs Unleashed: Which Inventory System Fits a Growing Product Business?",
+    "metaTitle": "Zoho Inventory vs Unleashed (2026) | Pricing, Order Limits & Manufacturing Compared",
+    "description": "Zoho Inventory and Unleashed both target growing wholesalers and makers, but they price very differently. A 2026 comparison of plans, order limits, manufacturing depth, accounting integration and who each one suits.",
+    "keywords": [
+      "Zoho Inventory vs Unleashed",
+      "Unleashed alternative",
+      "Unleashed inventory pricing",
+      "inventory software for wholesalers",
+      "Zoho Inventory comparison",
+      "inventory management Australia UK"
+    ],
+    "category": "Zoho Inventory",
+    "date": "2026-11-18",
+    "readMins": 7,
+    "excerpt": "Unleashed is a capable inventory platform with a price tag to match, and its base plans include far fewer sales orders than most buyers expect. Here is how it stacks up against Zoho Inventory on cost, depth and fit.",
+    "content": [
+      {
+        "type": "p",
+        "text": "Unleashed is one of the names that comes up most often when wholesalers, distributors and small manufacturers in Australia, New Zealand and the UK start shopping for proper inventory software. It has a strong reputation for stock control, purchasing and light production, and it pairs well with Xero and QuickBooks Online. Zoho Inventory competes for the same buyers from a different starting point: a lower entry price, order-based plans, and a direct path into the wider Zoho suite. This comparison focuses on the questions that usually decide the choice: what you will actually pay, how much manufacturing you need, and what your accounting stack looks like."
+      },
+      {
+        "type": "h2",
+        "text": "Pricing: two very different models"
+      },
+      {
+        "type": "p",
+        "text": "Zoho Inventory prices per organisation, with each plan defined mainly by how many orders you process each month. Unleashed prices per subscription with a set number of users and a small monthly sales order allowance, then sells upgrades for more orders, users, integrations and modules."
+      },
+      {
+        "type": "table",
+        "head": [
+          "",
+          "Zoho Inventory",
+          "Unleashed"
+        ],
+        "rows": [
+          [
+            "Entry paid plan",
+            "Standard, about US$29/org/month billed annually",
+            "Core, A$449/month or A$4,939/year (list)"
+          ],
+          [
+            "Next tier",
+            "Premium about US$79, Plus about US$129, Enterprise about US$249 per month",
+            "Pro, A$819/month or A$9,009/year (list)"
+          ],
+          [
+            "Orders included",
+            "500 to 15,000 per month depending on plan",
+            "100 sales orders per month on Core and Pro"
+          ],
+          [
+            "More orders",
+            "Add-on order blocks or move up a plan",
+            "Order upgrades, e.g. 500 orders A$70/month, 1,500 A$200/month, unlimited A$490/month"
+          ],
+          [
+            "Users included",
+            "Set per plan, extra users as a low-cost add-on",
+            "3 on Core, 5 on Pro; extra users about A$69 to A$79/month each"
+          ],
+          [
+            "Free option",
+            "Free plan (50 orders/month, 1 user)",
+            "14-day free trial, no free plan"
+          ],
+          [
+            "Onboarding",
+            "Self-serve, or a Zoho partner",
+            "Paid onboarding packages, from about A$449 self-service to about A$7,999 full onboarding"
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Zoho figures are indicative 2026 USD list prices billed annually; Unleashed figures are its published Australian list prices excluding GST at the time of writing, and Unleashed sometimes runs promotional discounts. Both vendors price differently by region and change plans periodically. Always verify current pricing on Zoho's and Unleashed's official sites before deciding."
+      },
+      {
+        "type": "p",
+        "text": "The practical takeaway: a business processing 1,000 sales orders a month fits comfortably inside a mid-tier Zoho Inventory plan, while on Unleashed it needs a Core or Pro subscription plus an order upgrade. Over a year, the gap between the two is often several thousand dollars before any add-on modules are counted."
+      },
+      {
+        "type": "h2",
+        "text": "Manufacturing and production depth"
+      },
+      {
+        "type": "p",
+        "text": "This is where Unleashed earns its price. It supports bills of materials, assemblies and production through its Production and Manufacturing module, which is included on Pro and available as an add-on on Core. Its Advanced Inventory Manager and Warehouse Management and Multi-Bin features (also bundled on Pro) give tighter control for businesses with complex stock movements."
+      },
+      {
+        "type": "p",
+        "text": "Zoho Inventory handles light manufacturing through composite items and assemblies: you define the components, build the finished item, and stock levels update on both sides. That covers kitting, bundling and simple assembly well. It is not a full MRP system, so it does not do capacity planning or multi-level work orders with routing. If production scheduling is central to your business, a dedicated manufacturing tool, or Zoho Inventory paired with a custom Zoho Creator app, is worth considering."
+      },
+      {
+        "type": "h2",
+        "text": "Accounting and the wider stack"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Unleashed is designed to sit alongside an external accounting package, most commonly Xero or QuickBooks Online, with a limited number of basic integrations included per plan and extra integrations charged monthly",
+          "Zoho Inventory shares its data model with Zoho Books, so items, contacts, invoices and bills flow between them natively without a connector to maintain",
+          "Zoho Inventory also connects to Zoho CRM, Zoho Commerce and marketplaces such as Shopify and Amazon, and it is included in Zoho One for businesses that want CRM, finance and HR in one licence",
+          "For Indian businesses, Zoho Inventory supports GST invoicing and e-way bills natively, while Unleashed is built primarily for ANZ, UK and North American tax environments"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Which should you choose?"
+      },
+      {
+        "type": "p",
+        "text": "Unleashed is a good fit if you are a manufacturer or distributor in Australia, New Zealand or the UK, you are committed to Xero or QuickBooks, production with bills of materials is a daily activity, and the budget allows for the Pro tier plus order upgrades and onboarding."
+      },
+      {
+        "type": "p",
+        "text": "Zoho Inventory is usually the better fit if order volume is high relative to budget, your manufacturing is light assembly or kitting, you want inventory, accounting and CRM on one platform, or you operate across several countries including India or the UAE where Zoho has strong local tax support."
+      },
+      {
+        "type": "p",
+        "text": "As a certified Zoho partner, we often run a short fit assessment before a decision: real monthly order counts, the production steps you actually perform, and the integrations you cannot live without. Those three numbers usually settle the comparison faster than any feature list."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is Zoho Inventory cheaper than Unleashed?",
+        "a": "For most small and mid-sized businesses, yes. Zoho Inventory's paid plans start at roughly US$29 per organisation per month billed annually and include hundreds to thousands of orders, while Unleashed's Core plan lists at A$449 a month with 100 sales orders included and paid upgrades beyond that. Verify current pricing on both vendors' official sites, as promotions and regional pricing vary."
+      },
+      {
+        "q": "Can Zoho Inventory handle manufacturing like Unleashed?",
+        "a": "Zoho Inventory handles light manufacturing such as assemblies, kits and bundles through composite items. Unleashed goes further with bills of materials and a dedicated production module. If you need full production planning, look at a specialised manufacturing tool or a custom build on Zoho Creator alongside Zoho Inventory."
+      },
+      {
+        "q": "Can I migrate from Unleashed to Zoho Inventory?",
+        "a": "Yes. Products, customers, suppliers, opening stock by warehouse and open orders can be exported from Unleashed and imported into Zoho Inventory. The key is to pick a clean cutover date, reconcile stock values with your accountant, and map units, price lists and batch or serial data carefully before going live."
+      }
+    ],
+    "relatedApp": {
+      "label": "Zoho Inventory Implementation",
+      "href": "/zoho-inventory"
+    }
+  },
+  {
+    slug: "tds-in-zoho-books-india-setup-guide",
+    title: "TDS in Zoho Books: Setup, Vendor Mapping and the Income Tax Act 2025 Changes",
+    metaTitle: "TDS in Zoho Books (2026) | Setup, Section 393 Changes & Higher-Rate Vendors",
+    description:
+      "How to set up and run TDS in Zoho Books for Indian businesses in 2026: TDS rates, vendor mapping, customer-deducted TDS, higher-rate deductions, and what changed when the Income Tax Act 2025 took effect on 1 April 2026.",
+    keywords: [
+      "TDS in Zoho Books",
+      "Zoho Books TDS setup",
+      "Zoho Books Section 393",
+      "Income Tax Act 2025 TDS Zoho Books",
+      "Zoho Books TDS receivable",
+      "Zoho Books 206AB"
+    ],
+    category: "Zoho Books",
+    date: "2026-11-20",
+    readMins: 7,
+    excerpt:
+      "TDS mistakes rarely show up until a vendor complains about a mismatch in their tax credit statement. Here is how to configure TDS in Zoho Books properly, and what to check after the move to the Income Tax Act 2025.",
+    content: [
+      { type: "p", text: "For most Indian businesses, TDS is the compliance task that quietly breaks. GST gets attention because returns are monthly and visible. TDS errors surface months later, when a vendor's tax credit does not match what you deducted, or when a notice arrives for a short deduction on a contractor bill that nobody tagged correctly." },
+      { type: "p", text: "Zoho Books handles TDS natively, but it only works as well as the setup behind it. This guide covers what to configure, how the day-to-day flow works, and what changed in 2026 when the Income Tax Act, 2025 replaced the 1961 Act." },
+      { type: "h2", text: "What changed on 1 April 2026" },
+      { type: "p", text: "The Income Tax Act, 2025 took effect from 1 April 2026. For TDS, the old section numbers (194C, 194J, 194H and so on) were consolidated under Section 393, and TCS under Section 394. Zoho's own guidance states that TDS rates themselves remain largely unchanged; what changed is the numbering, some splits of existing sections, and the return forms." },
+      {
+        type: "table",
+        head: ["Area", "Before (1961 Act)", "From 1 April 2026"],
+        rows: [
+          ["TDS on resident payments", "Sections 194A, 194C, 194H, 194J and others", "Section 393(1), with lottery-type payments under 393(3)"],
+          ["TDS on non-resident payments", "Section 195 and related sections", "Section 393(2)"],
+          ["TCS", "Section 206C", "Section 394(1)"],
+          ["Quarterly TDS statement (non-salary)", "Form 26Q", "Form 140"],
+          ["Quarterly TDS statement (salary)", "Form 24Q", "Form 138"],
+          ["Non-resident TDS statement", "Form 27Q", "Form 144"],
+          ["TCS statement", "Form 27EQ", "Form 143"]
+        ]
+      },
+      { type: "p", text: "Some TCS rates did change, including certain foreign remittance and overseas tour package cases, and categories such as scrap and minerals. Section 194LD was removed. Confirm the specific rates that apply to your transactions with your chartered accountant." },
+      { type: "h2", text: "How Zoho Books handled the transition" },
+      { type: "p", text: "Zoho added a one-time update, offered through a banner on the Home page. Running it renamed renumbered sections on the TDS Rates page under Settings, then Direct Taxes, ended the old rates on 31 March 2026, created matching new rates from 1 April 2026, and updated vendor mappings and recurring bills and invoices that used renumbered sections." },
+      { type: "note", text: "The update could not map sections that were split into several new categories, such as the old 194J, 194A, 194C and some non-resident sections. Those vendors and recurring transactions need to be re-mapped by hand. If your organisation is still showing old section numbers on bills dated after 1 April 2026, review the TDS Rates page and vendor settings now, before your next quarterly statement." },
+      { type: "h2", text: "Setting up TDS correctly" },
+      {
+        type: "ul",
+        items: [
+          "Enter your TAN and organisation tax details before recording any TDS transactions",
+          "Review the TDS Rates list under Settings, then Direct Taxes, and remove or end any rates you never use, so staff cannot pick the wrong one",
+          "Capture PAN for every vendor; a missing PAN generally means a higher deduction rate and is the most common cause of mismatches",
+          "Set a default TDS rate on each vendor record, so bills apply it automatically instead of relying on whoever enters the bill",
+          "For contractors, professionals and landlords, check whether the old section was split under the new Act and map the vendor to the right new category",
+          "Agree with your accountant who reviews TDS each month before the deposit deadline"
+        ]
+      },
+      { type: "h2", text: "The day-to-day flow" },
+      { type: "p", text: "When you record a vendor bill, Zoho Books applies the vendor's TDS rate, reduces the amount payable to the vendor and records the deducted amount as TDS payable, a liability. You pay the vendor the net amount and deposit the TDS with the government separately, then record that payment against the TDS payable account so the liability clears." },
+      { type: "p", text: "The reverse happens with customers. If a customer deducts TDS from your invoice, you record the payment received along with the TDS amount withheld. That amount sits as TDS receivable, an asset you later claim against your own tax liability. Reconcile it against your annual tax credit statement regularly; customers who deduct but do not deposit or file are a real cash risk." },
+      { type: "h2", text: "Higher-rate deductions for non-filers" },
+      { type: "p", text: "Where a vendor is a specified non-filer, or has not provided PAN, a higher deduction rate applies. Zoho Books lets you create a separate TDS rate marked as a higher rate, choose the reason, and set it as that vendor's default. The TDS summary report then shows the reason for higher deduction, which you need when preparing the quarterly statement. Use the Income Tax Department's compliance check facility to confirm a vendor's status rather than guessing." },
+      { type: "h2", text: "Reports and month-end checks" },
+      {
+        type: "ul",
+        items: [
+          "Run the TDS summary report monthly and compare total TDS payable with what you are about to deposit",
+          "Check that every bill from a TDS-applicable vendor actually carries TDS; filter bills by vendor and look for blanks",
+          "Keep challan details recorded against each payment so your quarterly statement data is complete",
+          "Reconcile TDS receivable against the government's tax credit statement at least every quarter"
+        ]
+      },
+      { type: "p", text: "Quarterly statements are filed through the government's TDS systems. Many businesses have their chartered accountant prepare and file them using data from Zoho Books reports; confirm the current export options in your Zoho Books edition before planning your filing process around them." },
+      { type: "h2", text: "Where a partner helps" },
+      { type: "p", text: "As a certified Zoho partner, the TDS work we do is mostly clean-up and prevention: auditing vendor masters for missing PAN and wrong sections, re-mapping vendors affected by the section splits, setting up approval rules so bills cannot be posted without TDS where it applies, and building a month-end checklist your finance team actually follows. It is unglamorous work, but it is what keeps vendor disputes and notices away." }
+    ],
+    faqs: [
+      {
+        q: "Does Zoho Books support TDS under the Income Tax Act 2025?",
+        a: "Yes. Zoho released an update that renumbered TDS sections under Section 393 and TCS under Section 394 from 1 April 2026, and moved vendor mappings and recurring transactions across. Sections that were split into several categories need to be re-mapped manually."
+      },
+      {
+        q: "How do I record TDS deducted by a customer in Zoho Books?",
+        a: "Record the customer payment and enter the TDS amount the customer withheld. Zoho Books books it as TDS receivable, which you reconcile against your tax credit statement and claim against your own tax liability."
+      },
+      {
+        q: "Can Zoho Books apply a higher TDS rate for vendors without PAN or non-filers?",
+        a: "Yes. You can create a TDS rate marked as a higher rate, select the reason, and set it as the vendor's default. The reason appears in the TDS summary report for your quarterly statement. Confirm applicable rates with your chartered accountant."
+      }
+    ],
+    relatedApp: { label: "Zoho Books Implementation", href: "/zoho-books" }
+  },
+  {
+    slug: "zoho-inventory-price-lists-wholesale-customer-pricing",
+    title: "Zoho Inventory Price Lists: Wholesale, Customer-Specific and Volume Pricing Set Up Properly",
+    metaTitle: "Zoho Inventory Price Lists (2026) | Wholesale, Customer & Volume Pricing Setup",
+    description:
+      "How to use price lists in Zoho Inventory for wholesale tiers, customer-specific rates, volume breaks and vendor pricing, plus how to structure them so sales teams stop overriding prices by hand.",
+    keywords: [
+      "Zoho Inventory price list",
+      "Zoho Inventory volume pricing",
+      "Zoho Inventory wholesale pricing",
+      "Zoho Inventory customer specific pricing",
+      "Zoho Inventory markup markdown",
+      "Zoho Inventory purchase price list"
+    ],
+    category: "Zoho Inventory",
+    date: "2026-11-23",
+    readMins: 7,
+    excerpt:
+      "If your team types prices into every sales order, your margins depend on memory. Price lists in Zoho Inventory let you set wholesale tiers, customer rates and volume breaks once and apply them automatically.",
+    content: [
+      { type: "p", text: "In most distribution and wholesale businesses, pricing lives in someone's head or a spreadsheet on the sales manager's laptop. The dealer in Pune gets one rate, the retail chain gets another, the export customer is billed in dollars, and anyone ordering more than a carton gets a break. When that knowledge is applied by hand on every sales order, two things happen: orders slow down, and margins leak through well-meant overrides." },
+      { type: "p", text: "Zoho Inventory's price lists exist to take that logic out of people's heads and into the system. This guide covers how they work, the main pricing patterns, and how to structure them so they stay manageable as your catalogue grows." },
+      { type: "h2", text: "What a price list does" },
+      { type: "p", text: "A price list is a set of adjusted rates that overrides an item's default selling or purchase price for a particular customer, vendor or transaction. Each price list has a type, Sales or Purchases, so you can manage what you charge customers and what you have agreed to pay suppliers in the same way. Items that are not included in a price list simply keep their default rate." },
+      {
+        type: "table",
+        head: ["Pricing scheme", "How it works", "Best for"],
+        rows: [
+          ["Markup or markdown by percentage", "Adjusts all item rates up or down by a set percentage, with a round-off value", "Simple tiers such as dealer at 10% off, or a uniform export markup"],
+          ["Individual item rates", "You enter a specific rate per item, in a chosen currency", "Negotiated contract prices for key accounts, or foreign-currency price lists"],
+          ["Volume pricing", "Price breaks by start and end quantity, up to 10 ranges per item", "Carton, case or pallet discounts; distributors rewarding larger orders"]
+        ]
+      },
+      { type: "note", text: "Quantities that fall outside every volume range you define revert to the item's default price, so make sure your ranges cover the full span of order sizes you actually see." },
+      { type: "h2", text: "Turning price lists on" },
+      { type: "p", text: "Price lists are switched off by default. Enable them from Settings, under Module Settings, then Items, in the Price Lists section. There is also an option to apply a price list to each individual item in a transaction rather than to the whole document. Turn that on only if your team genuinely needs to mix price lists within one order, because it adds a decision on every line." },
+      { type: "h2", text: "Three common patterns" },
+      { type: "p", text: "Tiered channel pricing. Create one sales price list per channel, for example Distributor, Dealer and Retail, using markdown percentages from your standard rate. Assign the right list to each customer and every order picks up the correct tier automatically." },
+      { type: "p", text: "Key-account contract pricing. For your top customers with negotiated rates on specific SKUs, use individual item rates. Keep these lists short and focused on the SKUs actually in the contract; everything else falls back to the default price or the customer's channel tier." },
+      { type: "p", text: "Volume breaks. Where order size drives price, use volume pricing on the items that matter. A building-materials distributor might set one rate for 1 to 49 units, a lower rate for 50 to 199 and another for 200 and above. Bulk range updates let you apply percentage changes across ranges rather than editing each one." },
+      { type: "h2", text: "Assigning price lists to customers and vendors" },
+      { type: "p", text: "Open the customer or vendor, edit the record, and select the price list in the Other Details section. From then on, that list is applied on their sales orders and invoices, or on purchase orders and bills for vendors. Users can still pick a price list from the dropdown above the item table on a transaction, which is useful for one-off promotions." },
+      {
+        type: "ul",
+        items: [
+          "Restrict who can create and edit price lists using role permissions, so pricing is owned by one or two people rather than everyone who raises an order",
+          "Use purchase price lists to record agreed supplier rates, then compare bills against them to catch price creep",
+          "Build and maintain large price lists in a spreadsheet and import them as CSV or TSV; export them before any big change so you have a record of the old rates",
+          "Mark old or seasonal lists inactive instead of deleting them, since deletion cannot be undone"
+        ]
+      },
+      { type: "h2", text: "Mistakes that undo the benefit" },
+      {
+        type: "ul",
+        items: [
+          "One price list per customer for hundreds of customers. It becomes impossible to update. Use channel tiers and reserve customer-specific lists for genuine contracts",
+          "Leaving sales staff free to overwrite rates on every line, which quietly bypasses the lists. Review rate overrides in your sales reports",
+          "Volume ranges with gaps, so some quantities fall back to the full default price and customers query the invoice",
+          "Forgetting to update lists after a cost increase. Schedule a quarterly pricing review and update via import"
+        ]
+      },
+      { type: "h2", text: "Price lists across your Zoho stack" },
+      { type: "p", text: "Because Zoho Inventory shares item and contact data with Zoho Books, the rates applied on sales orders carry through to invoices and into your accounts. If you sell through Zoho CRM as well, plan where quotes are created so reps are not working from a different set of prices. Plan features and limits differ between Zoho Inventory editions and change over time, so verify current plan details and pricing on Zoho's official site before you design around a specific capability." },
+      { type: "p", text: "As a certified Zoho partner, we usually design the pricing structure on paper first: how many tiers, which customers need contract rates, which SKUs get volume breaks, and who owns changes. Building the lists in Zoho Inventory after that takes hours, not weeks, and the structure survives your next price increase." }
+    ],
+    faqs: [
+      {
+        q: "Can I set different prices for different customers in Zoho Inventory?",
+        a: "Yes. Create sales price lists, using percentage markups or markdowns, individual item rates or volume pricing, and assign a price list to each customer in their contact record. It then applies automatically on their sales orders and invoices."
+      },
+      {
+        q: "Does Zoho Inventory support quantity-based or volume pricing?",
+        a: "Yes. Volume pricing lets you set price breaks by start and end quantity, with up to 10 ranges per item. Quantities outside the ranges you define use the item's default price."
+      },
+      {
+        q: "Can I use price lists for purchases as well as sales?",
+        a: "Yes. When you create a price list you choose its type, Sales or Purchases. Purchase price lists can be assigned to vendors and apply on purchase orders and bills."
+      }
+    ],
+    relatedApp: { label: "Zoho Inventory Implementation", href: "/zoho-inventory" }
+  },
+  {
+    slug: "zoho-inventory-shipping-integrations-carriers-labels-tracking",
+    title: "Zoho Inventory Shipping Integrations: Carriers, Labels and Tracking Explained",
+    metaTitle: "Zoho Inventory Shipping Integrations (2026) | Shiprocket, Delhivery, Easyship",
+    description:
+      "How shipping works inside Zoho Inventory: which carrier and aggregator integrations exist by region, how labels and live rates are generated from a package, how tracking updates sales orders, and what to check before you switch it on.",
+    keywords: [
+      "Zoho Inventory shipping integration",
+      "Zoho Inventory Shiprocket",
+      "Zoho Inventory Delhivery integration",
+      "Zoho Inventory shipping label",
+      "Zoho Inventory Easyship",
+      "Zoho Inventory shipment tracking"
+    ],
+    category: "Zoho Inventory",
+    date: "2026-11-25",
+    readMins: 7,
+    excerpt:
+      "Zoho Inventory can fetch carrier rates, print labels and track deliveries without leaving the app. Here is which integrations apply where, how the package-to-shipment flow works, and the setup decisions that save rework later.",
+    content: [
+      { type: "p", text: "For most product businesses, the slowest part of order fulfilment is not picking stock. It is the hop between systems: copying addresses from the order into a courier portal, comparing rates by hand, downloading a label, then pasting a tracking number back into the order so someone can answer the customer's 'where is my parcel?' email. Zoho Inventory's shipping integrations are designed to remove that hop. Done well, a packer goes from packed box to printed label in one screen, and the sales order closes itself when the courier reports delivery." },
+      { type: "p", text: "This guide covers what is available, how the flow works, and the practical choices we make when setting it up for clients in India and abroad." },
+      { type: "h2", text: "Which shipping integrations are available, and where" },
+      { type: "p", text: "Zoho Inventory supports two kinds of shipping connection. Direct carrier integrations connect to one courier. Aggregator integrations, such as Shiprocket or Easyship, connect to a platform that sits in front of many couriers and lets you compare their rates. Zoho's own announcement of its expanded shipping module lists regional availability as follows." },
+      {
+        type: "table",
+        head: ["Integration", "Type", "Where it applies", "Worth knowing"],
+        rows: [
+          ["Shiprocket", "Aggregator", "India only", "Access to many courier services, plus hyper-local same-city delivery options"],
+          ["Delhivery", "Direct carrier", "India only", "Wide pin code coverage across India"],
+          ["Easyship", "Aggregator", "North America, LATAM, UK & Europe, APAC (not MEA)", "Useful for cross-border and multi-carrier rate comparison"],
+          ["Envia", "Aggregator", "North America, LATAM, UK & Europe, APAC (not MEA)", "Strong in Latin American markets"],
+          ["The Courier Guy", "Direct carrier", "South Africa only", "Local option for South African businesses"]
+        ]
+      },
+      { type: "p", text: "Depending on your region, Zoho Inventory also lists direct integrations with global carriers such as FedEx, UPS, DHL and others, and a post-shipment tracking integration with AfterShip. The exact list changes over time and differs by data centre, so check the Integrations section of your own Zoho Inventory organisation rather than relying on a marketing page." },
+      { type: "note", text: "The courier or aggregator bills you for each shipment at its own rates, and some aggregators work on a prepaid wallet or recharge balance. Shipping-related features and limits also vary by Zoho Inventory plan. Verify current pricing and plan limits on Zoho's official site, and the courier's rate card, before you budget." },
+      { type: "h2", text: "How the flow works inside Zoho Inventory" },
+      { type: "p", text: "Shipping in Zoho Inventory hangs off the sales order and the package. The sequence is the same regardless of which carrier you use:" },
+      {
+        type: "ul",
+        items: [
+          "Create and confirm the sales order. The delivery address and items come from here",
+          "Create a package for the items being shipped. This is where you enter a saved parcel type, or the actual dimensions and weight",
+          "Create a shipment from the package. Zoho Inventory takes the origin and destination pin or ZIP codes and fetches live rates and delivery options from the connected carriers",
+          "Pick a service. The label is generated inside Zoho Inventory, ready to download and print",
+          "Notify the customer. The shipment can send the carrier name, tracking number and tracking link",
+          "Let status flow back. Delivery updates pushed from the shipping platform update the shipment, and the sales order can close automatically once delivered"
+        ]
+      },
+      { type: "p", text: "Zoho's newer module creates the shipment inside Zoho Inventory itself. Earlier versions of some aggregator integrations relied more on the third-party website to generate labels, so if you set this up a few years ago and your team still logs in to the courier portal, it is worth revisiting." },
+      { type: "h2", text: "Setup decisions that matter" },
+      { type: "p", text: "The connection itself takes minutes: open Integrations, choose the carrier, sign in or paste the API credentials from your courier account, and set your pickup address. The work that actually determines whether shipping runs smoothly is upstream." },
+      {
+        type: "ul",
+        items: [
+          "Item weights and dimensions. Live rates are only as accurate as the weights on your items and packages. Missing weights are the most common reason rates look wrong",
+          "Standard parcel types. Define the box sizes you actually use so packers pick one instead of typing dimensions each time",
+          "Warehouse addresses. If you run several warehouses, each one needs a correct pickup address and pin code, or rates and pickups will be calculated from the wrong place",
+          "Cash on delivery. In India, decide how COD orders are flagged on the sales order so the courier collects the right amount, and how COD remittances are reconciled in Zoho Books",
+          "Customer notifications. Decide whether Zoho Inventory, the aggregator, or your storefront sends tracking emails, so customers do not get three different messages",
+          "Returns. Plan how reverse pickups connect to sales returns and credit notes, not just outbound shipments"
+        ]
+      },
+      { type: "h2", text: "Aggregator or direct carrier?" },
+      { type: "p", text: "A business shipping a few dozen parcels a day across India usually gets more from an aggregator: one account, several couriers, rate comparison per order, and less negotiation. A business with high, steady volume on one courier and a negotiated contract may prefer the direct integration to keep its contracted rates and account manager. Many of our clients run both, using the aggregator for long-tail pin codes and the direct carrier for their main lanes." },
+      { type: "p", text: "If you sell on marketplaces such as Amazon or Flipkart, remember that orders fulfilled by the marketplace's own logistics generally do not need a label from Zoho Inventory. Configure the shipping integration for your own-website and B2B orders, and let marketplace-fulfilled orders follow their own flow." },
+      { type: "h2", text: "Where a partner helps" },
+      { type: "p", text: "The integration is straightforward to switch on. The time goes into cleaning item master data, mapping warehouses, aligning COD and returns with accounting, and training packers on the package-to-shipment sequence. As a certified Zoho partner, we usually handle shipping as part of a wider Zoho Inventory rollout so fulfilment, stock and Zoho Books stay in step." }
+    ],
+    faqs: [
+      {
+        q: "Does Zoho Inventory integrate with Shiprocket?",
+        a: "Yes. Shiprocket is available for Indian organisations. Once connected, you can fetch rates from multiple couriers, generate labels and track shipments from within Zoho Inventory. Shiprocket bills shipping charges separately according to its own plans."
+      },
+      {
+        q: "Can Zoho Inventory print shipping labels?",
+        a: "Yes. After you create a package and a shipment with a connected carrier or aggregator, the label is generated inside Zoho Inventory and can be downloaded and printed. You need accurate weights and dimensions on the package for correct rates."
+      },
+      {
+        q: "Will the sales order update automatically when the parcel is delivered?",
+        a: "With the supported shipping integrations, delivery status is pushed back from the shipping platform, and the shipment and sales order can update or close automatically. Manual shipments without an integration need to be marked delivered by hand."
+      }
+    ],
+    relatedApp: { label: "Zoho Inventory Implementation", href: "/zoho-inventory" }
+  },
+  {
+    slug: "e-way-bill-zoho-inventory-setup-guide-india",
+    title: "How to Generate e-Way Bills in Zoho Inventory: India Setup Guide",
+    metaTitle: "e-Way Bill in Zoho Inventory (2026) | GSP Setup, Rules & Common Errors",
+    description:
+      "Step-by-step guide to generating e-way bills from Zoho Inventory: registering Zoho as your GSP, connecting the portal, which documents are supported, Part A and Part B, cancellation, and the 2025 rule changes to watch.",
+    keywords: [
+      "e-way bill Zoho Inventory",
+      "Zoho Inventory e-way bill setup",
+      "Zoho GSP e-way bill registration",
+      "generate e-way bill from invoice",
+      "e-way bill delivery challan Zoho",
+      "e-way bill rules 2025"
+    ],
+    category: "Zoho Inventory",
+    date: "2026-11-27",
+    readMins: 7,
+    excerpt:
+      "If you move goods worth more than ₹50,000, every dispatch needs an e-way bill. Zoho Inventory can generate them straight from invoices, delivery challans and credit notes. Here is how to set it up, what the system does and does not handle, and the rule changes that catch teams out.",
+    content: [
+      { type: "p", text: "For most Indian businesses that ship goods, the e-way bill is the step that holds up the truck. Someone in the warehouse finishes packing, then someone in accounts logs into the government portal, retypes the invoice, and pastes the number back. Zoho Inventory removes that double entry by generating e-way bills directly from your transactions through the portal's GSP route. This guide covers the setup, the daily workflow and the rules that still need a human eye." },
+      { type: "h2", text: "When an e-way bill is required" },
+      { type: "p", text: "An e-way bill is needed when goods worth more than ₹50,000 move by motorised transport, whether for a sale, a return, a job-work dispatch or a stock movement. Some states set a higher threshold for movement within the state, often ₹1,00,000, which is why Zoho lets you configure intra-state thresholds per GSTIN. Certain movements need one regardless of value, such as inter-state job work and handicraft goods. Exempt goods and non-motorised transport are excluded." },
+      { type: "note", text: "Thresholds and exemptions are set by the GST Council and individual states and do change. Confirm the current rules for your state on the official e-way bill portal or with your CA before relying on any figure here." },
+      { type: "h2", text: "Step 1: Register Zoho as your GSP" },
+      { type: "p", text: "This is a one-time step on the government e-way bill portal, not inside Zoho." },
+      {
+        type: "ul",
+        items: [
+          "Log in to the e-way bill portal with your GSTIN credentials and go to Registration, then For GSP",
+          "Verify with the OTP sent to your GST-registered mobile number",
+          "Choose Add/New, select Zoho Corporation as the GSP, then create a username (suffix ID) and password for this connection",
+          "Confirm that Zoho Corporation now appears in the GSP list under View"
+        ]
+      },
+      { type: "p", text: "Multi-factor authentication is now mandatory on the e-way bill and e-invoice portals for all taxpayers, rolled out in phases through April 2025, so keep the registered mobile number handy when you do this." },
+      { type: "h2", text: "Step 2: Connect the portal in Zoho Inventory" },
+      { type: "p", text: "In Zoho Inventory, open the e-Way Bills module, choose Change e-Way Bill Portal Settings, click Connect Now, enter the GSP username and password you just created, and click Save & Validate. If validation fails, the usual causes are a typo in the suffix ID or registering a different GSP name. If you have multiple GSTINs, each one needs its own registration and connection." },
+      { type: "h2", text: "Step 3: Generate e-way bills from transactions" },
+      { type: "p", text: "Zoho Inventory supports e-way bills on invoices, delivery challans and credit notes (credit-note e-way bills are saved as a delivery challan document type, in line with portal norms). In the e-Way Bills module, filter by period, transaction type and status Not Generated, open a transaction, choose Create New e-Way Bill, check the details and click Save and Generate." },
+      {
+        type: "table",
+        head: ["Section", "What it holds", "Where the data comes from in Zoho"],
+        rows: [
+          ["Part A", "Consignor, consignee, supply type, items, HSN, value", "Customer, item and transaction records"],
+          ["Part B", "Transport mode and vehicle number, or transporter document number and date", "Entered when generating, or later by the transporter"],
+          ["Distance", "Approximate distance in km, which sets validity", "Entered per bill; based on shipping PIN codes"]
+        ]
+      },
+      { type: "p", text: "Most failures at this step are data problems, not system problems: a missing HSN code on an item, no shipping PIN code on the customer, or an organisation address that does not match the GST registration. Cleaning item masters and customer addresses before go-live saves days of friction later." },
+      { type: "h2", text: "Bulk generation and offline workflows" },
+      { type: "p", text: "If you prefer the portal for high volumes, you can export invoices or credit notes from Zoho Inventory as JSON, upload them through the portal's bulk generation tool, and then associate each e-way bill number back to its transaction using Add e-Way Bill Details. Use Fetch from Portal on generated bills to pull the latest validity and status into Zoho." },
+      { type: "h2", text: "Cancel, exclude and correct" },
+      {
+        type: "ul",
+        items: [
+          "Cancel within 24 hours of generation from the e-Way Bills module, choosing a reason. Once an officer has verified the bill in transit it cannot be cancelled",
+          "To correct a mistake, cancel and generate a fresh e-way bill rather than trying to edit a generated one",
+          "Use Exclude for transactions that do not involve movement of goods, so they stop appearing in your Not Generated queue, and Restore if you excluded one by mistake"
+        ]
+      },
+      { type: "h2", text: "2025 rule changes that affect your workflow" },
+      {
+        type: "table",
+        head: ["Change", "Effective", "What it means in practice"],
+        rows: [
+          ["180-day document limit", "1 January 2025", "You cannot generate an e-way bill for an invoice or challan dated more than 180 days earlier, so backlogged dispatches need fresh documents"],
+          ["360-day extension cap", "1 January 2025", "A bill can be extended only up to 360 days from original generation"],
+          ["Mandatory MFA", "Phased, all taxpayers from 1 April 2025", "Portal logins and GSP registration need OTP verification"]
+        ]
+      },
+      { type: "p", text: "Validity runs at one day per 200 km for regular cargo (one day per 20 km for over-dimensional cargo) and counts from when Part B is entered. Extensions can be requested in a window around expiry for genuine reasons such as breakdowns or trans-shipment delays. Penalties for moving goods without a valid e-way bill start at ₹10,000 or the tax involved, whichever is higher, and goods can be detained." },
+      { type: "h2", text: "Our recommendation" },
+      { type: "p", text: "Set up the GSP connection, clean HSN codes and PIN codes, and train dispatch staff to generate the bill as the last step before the vehicle leaves. Review the Not Generated queue daily. As a certified Zoho partner we usually configure this alongside Zoho Books so invoices, e-invoices and e-way bills share the same data, which removes most of the mismatches GST audits flag." }
+    ],
+    faqs: [
+      {
+        q: "Does Zoho Inventory charge extra for e-way bill generation?",
+        a: "E-way bill generation is part of the India edition's GST features rather than a separately priced add-on, but plan features change. Verify current pricing and plan inclusions on Zoho's official site before you buy."
+      },
+      {
+        q: "Can I generate e-way bills for stock transfers between my own warehouses in Zoho Inventory?",
+        a: "Zoho's documented e-way bill support covers invoices, delivery challans and credit notes. For branch or warehouse transfers, the common approach is to raise a delivery challan for the movement and generate the e-way bill from it. Test this with your CA's guidance on supply type before going live."
+      },
+      {
+        q: "Why does Zoho show 'incorrect credentials' when connecting to the e-way bill portal?",
+        a: "Usually the username entered in Zoho does not match the GSP username created on the portal, or Zoho Corporation was not selected as the GSP. Re-check the GSP list on the portal under View, reset the password if needed, and validate again."
+      }
+    ],
+    relatedApp: { label: "Zoho Inventory", href: "/zoho-inventory" }
+  },
+  {
+    slug: "zoho-inventory-sales-returns-credit-notes-refunds",
+    title: "Sales Returns in Zoho Inventory: Receiving Stock, Credit Notes, Refunds and Damaged Goods",
+    metaTitle: "Zoho Inventory Sales Returns (RMA) Guide | Credit Notes, Refunds & Damaged Stock",
+    description:
+      "How sales returns actually work in Zoho Inventory: marking items returnable, creating a return from the sales order, receiving stock, issuing credit notes and refunds, and handling damaged goods with credit-only returns.",
+    keywords: [
+      "Zoho Inventory sales return",
+      "Zoho Inventory RMA",
+      "Zoho Inventory credit note refund",
+      "Zoho Inventory damaged goods return",
+      "return management Zoho Inventory"
+    ],
+    category: "Zoho Inventory",
+    date: "2026-11-30",
+    readMins: 7,
+    excerpt:
+      "In Zoho Inventory a sales return, a stock receive and a credit note are three separate steps. Get the order right and your stock and books stay accurate; skip one and they quietly drift apart.",
+    relatedApp: { label: "Zoho Inventory", href: "/zoho-inventory" },
+    content: [
+      { type: "p", text: "Returns are where inventory and accounting most often fall out of sync. A customer sends goods back, someone issues a refund, and nobody puts the stock back on the shelf in the system — or the stock comes back but the customer's balance never changes. Zoho Inventory avoids this by splitting a return into distinct steps, each with its own effect. Once you understand what each step does, returns become routine rather than a monthly reconciliation headache." },
+      { type: "h2", text: "The three steps and what each one changes" },
+      {
+        type: "table",
+        head: ["Step", "Where you do it", "What it changes"],
+        rows: [
+          ["Sales return", "From the original sales order: Create → Sales Return", "Records that the customer is returning specific quantities. It is proof of the return only — stock does not change yet."],
+          ["Receive", "From the sales return: Receive", "Adds the returned quantities back to stock. Can be done in parts if items arrive separately."],
+          ["Credit note", "From the sales return: More → Create Credit Note", "Credits the customer's account and updates accounting stock. The credit can then be refunded or applied to an invoice."]
+        ]
+      },
+      { type: "p", text: "The key point is that creating a sales return on its own does not increase your stock. Many teams create the return, assume the job is done, and later find their stock counts are short. The physical stock only goes up when someone clicks Receive against the return." },
+      { type: "h2", text: "Before you start: make items returnable" },
+      { type: "p", text: "Zoho Inventory only lets you return items that are flagged as returnable. You can switch on Returnable Item when creating or editing an item, or select several items in the list and use More Actions → Mark as Returnable to update them in bulk. It's worth doing this during initial setup so the warehouse team doesn't hit a blocked return on day one." },
+      { type: "p", text: "There are also a few things that cannot be returned through this flow: service items, items that only have purchase information, and orders that were drop shipped or manually fulfilled. If a large share of your sales are drop shipped, plan a separate process for those returns." },
+      { type: "h2", text: "Creating and receiving a return" },
+      {
+        type: "ul",
+        items: [
+          "Open the original sales order and choose Create → Sales Return",
+          "Enter the quantity being returned for each line and save",
+          "When the goods physically arrive, open the sales return and click Receive",
+          "If only part of the return has arrived, receive what you have and click Receive again later for the rest",
+          "For serial- or batch-tracked items, add the serial or batch numbers on the receive, so the exact units go back into stock"
+        ]
+      },
+      { type: "note", text: "Serial and batch numbers on return receipts depend on advanced inventory tracking being enabled in Settings → Preferences → Items. If you track serials or batches, confirm this setting before your first return, or returned units won't be traceable." },
+      { type: "h2", text: "Credit notes and refunds" },
+      { type: "p", text: "Once the return is recorded, create the credit note from the sales return using More → Create Credit Note. From there you have two choices. If the customer wants their money back, open the credit note and use More → Refund, entering the amount and the account the refund is paid from. If the customer is a regular buyer who'd rather keep a balance, use Apply to Invoice to offset the credit against an open invoice — note that credits can only be applied to invoices for the same customer." },
+      { type: "p", text: "Keeping the credit note tied to the return, rather than raising a standalone credit note in your accounting app, is what preserves the audit trail: anyone can see which order, which return and which receipt the credit relates to." },
+      { type: "h2", text: "Damaged, expired or unsellable goods" },
+      { type: "p", text: "Not every return should go back into sellable stock. For damaged or expired goods, Zoho Inventory provides a credit-only option on the sales return: tick the box indicating the return contains credit-only goods, and enter the damaged quantity in the Credit-Only column instead of Return Quantity. Credit-only quantities are not added to stock and cannot be received — the system treats them as if the customer never sent them back — but you still have a recorded return to raise the credit note and refund against." },
+      { type: "p", text: "This keeps your sellable stock honest. A common mistake is receiving damaged goods back into stock and then writing them off later with an adjustment, which inflates stock in between and makes reports unreliable." },
+      { type: "h2", text: "A simple returns policy that matches the system" },
+      {
+        type: "ul",
+        items: [
+          "Agree who creates the return (sales or support) and who receives it (warehouse)",
+          "Inspect goods on arrival and decide: sellable, so Receive; or damaged, so credit-only",
+          "Raise the credit note the same day the return is approved",
+          "Decide whether your default is refund or credit against future invoices",
+          "Review open returns that have not been received weekly — they are usually stock that has gone missing in transit or paperwork that was never finished"
+        ]
+      },
+      { type: "p", text: "As a certified Zoho partner, we set up return flows that fit how your warehouse and accounts teams actually work — including returnable item flags, serial and batch tracking, approval steps and the reports that catch returns left half-finished." }
+    ],
+    faqs: [
+      {
+        q: "Does creating a sales return in Zoho Inventory add the stock back?",
+        a: "No. A sales return only records that goods are being returned. Stock increases when you click Receive on the return, and you can receive in parts if items arrive separately."
+      },
+      {
+        q: "How do I handle damaged returns in Zoho Inventory without adding them to stock?",
+        a: "Use the credit-only option on the sales return and enter the damaged quantity as Credit-Only. Those units are not added to stock, but you can still create a credit note and refund the customer."
+      },
+      {
+        q: "Can I return items from a drop-shipped order?",
+        a: "Not through the standard sales return flow. Zoho Inventory does not support sales returns for drop-shipped or manually fulfilled orders, so these need a separate process, typically handled directly with the supplier and a credit note in your books."
+      }
+    ]
   }
 ];
 
